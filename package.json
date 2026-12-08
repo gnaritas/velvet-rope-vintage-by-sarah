@@ -1,0 +1,12 @@
+{
+  "name": "velvet-rope-vintage-by-sarah-site",
+  "version": "1.0.0",
+  "description": "Velvet Rope Vintage by Sarah — Santa Barbara CA (t_ea66c498) template-v2 static site + contact relay",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

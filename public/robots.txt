@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://velvet-rope-vintage-by-sarah-demo.up.railway.app/sitemap.xml
