@@ -1,0 +1,43 @@
+{
+ "slug": "velvet-rope-vintage-by-sarah",
+ "biz": "Velvet Rope Vintage by Sarah",
+ "matched_name": "Velvet Rope Vintage by Sarah",
+ "source": "instagram-owner-grid",
+ "source_url": "https://www.instagram.com/sarahanticouni/",
+ "note": "GBP harvest NOMATCH 2026-12-08 (shop has no own listing yet; resolver returned The Vintage Fox homonym fid). Owner IG grid @sarahanticouni \u2014 the account of the card owner-post instagram.com/p/DfBpdcKlLNl (\"my shop will be in the old Sears building with Miss Daisy Consigment\"); her grid promo tile reads NEW AT MISS DAISYS CONSIGNMENT SHOP / The Velvet Rope Vintage by Sarah. Vision-checked contact sheet: no different-business signage in selected tiles.",
+ "count": 4,
+ "photos": [
+  {
+   "file": "ig-1.jpg",
+   "alt": "Mannequin in a vintage crinoline gown with fur-trimmed bolero, boutique clothing racks behind",
+   "bytes": 75195,
+   "w": 480,
+   "h": 640,
+   "sha256": "f261d336e83b53988aaa0bde7ab41d1780dda0452138bdcb056f4ed76aa443be"
+  },
+  {
+   "file": "ig-2.jpg",
+   "alt": "Vintage tailored jacket and skirt set modeled in the boutique",
+   "bytes": 35090,
+   "w": 427,
+   "h": 640,
+   "sha256": "ce5889724eb5757fd4e11375a231c8e3e11419f82bb6935727e6402083e0d301"
+  },
+  {
+   "file": "ig-3.jpg",
+   "alt": "Floor-length vintage fur coat with black boots on a marble staircase",
+   "bytes": 43094,
+   "w": 427,
+   "h": 640,
+   "sha256": "049a97726b8ba31b13115aec277d9277ad4f006250c9a5db6e9062276cd5d9cf"
+  },
+  {
+   "file": "ig-4.jpg",
+   "alt": "Red satin vintage tea-length dress on an ornate staircase",
+   "bytes": 48900,
+   "w": 480,
+   "h": 640,
+   "sha256": "13ff6da5e530f05300c4c5064f18e44a177f01a91f18040b3baa149f9f7ef39f"
+  }
+ ]
+}
